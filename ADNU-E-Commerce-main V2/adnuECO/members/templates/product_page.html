@@ -1,0 +1,177 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Page</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="{% static 'product_page.css' %}">
+    <link rel="stylesheet" type="text/css" href="{% static 'styles.css' %}">
+    <link href='https://fonts.googleapis.com/css?family=Inter' rel='stylesheet'>
+</head>
+
+<body>
+
+  {% include 'header.html' %}  
+
+    <!-- Product -->
+    <section style="font-family: Arial, sans-serif;">
+        <div class="container">
+          <div class="left">
+            <div class="main_image">
+              <img src="https://media.karousell.com/media/photos/products/2021/8/18/genshin_impact_klee_dodoco_cro_1629289573_c5f6d1b8_progressive.jpg" class="slide">
+            </div>
+            <div class="option flex">
+              <img src="https://i.pinimg.com/736x/5c/81/bf/5c81bff93198c92a8380224dcb1c22d6.jpg" onclick="img('https://i.pinimg.com/736x/5c/81/bf/5c81bff93198c92a8380224dcb1c22d6.jpg')">
+              <img src="https://media.karousell.com/media/photos/products/2021/8/18/genshin_impact_klee_dodoco_cro_1629289573_c5f6d1b8_progressive.jpg" onclick="img('https://media.karousell.com/media/photos/products/2021/8/18/genshin_impact_klee_dodoco_cro_1629289573_c5f6d1b8_progressive.jpg')">
+              <img src="https://i.etsystatic.com/32081763/r/il/0c5bd8/3655616872/il_fullxfull.3655616872_l7nm.jpg" onclick="img('https://i.etsystatic.com/32081763/r/il/0c5bd8/3655616872/il_fullxfull.3655616872_l7nm.jpg')">
+            </div>
+          </div>
+          <div class="right">
+            <h3>Genshin Impact Klee Dodoco Crochet keychain</h3>
+            <p class="P-R">5 ⭐⭐⭐⭐⭐ 26 ratings | 29 Sold </p>
+            <h4> <strong>P</strong>100 </h4>
+            <h5>About this Item</h5>
+            <p>-Size: 6 inch</p>
+            <p>-Weight: 1kg</p>
+            <p>-Material: Cotton & Alpaca</p>
+            <p>-Dry wash only</p>
+            <h5>Variety's:</h5>
+            <div class="Var">
+                <img src="https://i.etsystatic.com/32081763/r/il/0c5bd8/3655616872/il_fullxfull.3655616872_l7nm.jpg" onclick="img('https://i.etsystatic.com/32081763/r/il/0c5bd8/3655616872/il_fullxfull.3655616872_l7nm.jpg')">
+            </div>
+            <h5>Quantity</h5>
+            <div class="add flex1">
+              <span id="decrement">-</span>
+              <label id="quantity">1</label>
+              <span id="increment">+</span>
+            </div>
+
+            <button class="Buy">Buy Now</button>
+            <button class="Cart">Add to Cart</button>
+          </div>
+        </div>
+      </section>
+    
+      <script>
+        // change pic
+        function img(anything) {
+          document.querySelector('.slide').src = anything;
+        }
+
+        function change(change) {
+          const line = document.querySelector('.home');
+          line.style.background = change;
+        }
+          
+         // Quantity counter
+        const decrementButton = document.getElementById('decrement');
+        const incrementButton = document.getElementById('increment');
+        const quantityLabel = document.getElementById('quantity');
+
+        decrementButton.addEventListener('click', () => {
+          let quantity = parseInt(quantityLabel.textContent);
+          if (quantity > 1) {
+            quantity--;
+            quantityLabel.textContent = quantity;
+          }
+        });
+
+        incrementButton.addEventListener('click', () => {
+          let quantity = parseInt(quantityLabel.textContent);
+          quantity++;
+          quantityLabel.textContent = quantity;
+        });
+          
+      </script>
+    </div>
+
+    <!-- Shop -->
+    <section style="font-family: Arial, sans-serif;">
+        <div class="Flag">
+            <div class="Shop">
+                <img src="https://i.ibb.co/tPPXZR5/Ellipse-6.png" alt="Ellipse-6" border="0" class="Knit">
+            </div>
+            <div class="Info">
+                <p>Knit n' Clean</p>
+                <p>Followers Count |</p>
+                <p>Ratings</p>
+            </div>
+            <div class="Info2">
+                <p>Location&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Xavier Hall Ground Floor</p>
+                <p>Email&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="">KnitnClean@gmail.com</a></p>
+                <p>Products&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;50</p>
+            </div>
+            <div class="bt-con">
+                <button class="bt">+Follow</button>
+                <button class="bt">Message</button>
+                <a href="{% url 'store' %}">
+                <button class="bt">Enter Shop</button>
+                </a>
+            </div>
+
+        </div>
+
+   
+    </section>
+    <br>
+    <br>
+    <br>
+
+  <!-- Review Section -->
+
+  <h3 style="margin-left: 300px;" style="font-family: Arial, sans-serif;">Check out our Reviews (26) ⭐⭐⭐⭐⭐</h3>
+
+  <div class="box" style="font-family: Arial, sans-serif;">
+    <div class="content">
+      <div class="image"><img src="https://static.vecteezy.com/system/resources/thumbnails/005/129/844/small_2x/profile-user-icon-isolated-on-white-background-eps10-free-vector.jpg" alt=""></div>
+      <div class="info">
+        <div class="name">Anonymous</div>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <div class="review">This is one animal myth that's true: Eating parts of a pufferfish can kill you because, in a defense mechanism to ward off predators, it contains a deadly chemical called tetrodotoxin. There's enough in one pufferfish to kill 30 people—and there’s no antidote. Still, pufferfish, called fugu, is a highly-prized delicacy in Japan, but can only be prepared by well-trained chefsAnonymous</div>
+      </div>
+    </div>
+    <div class="content">
+      <div class="image"><img src="https://static.vecteezy.com/system/resources/thumbnails/005/129/844/small_2x/profile-user-icon-isolated-on-white-background-eps10-free-vector.jpg" alt=""></div>
+      <div class="info">
+        <div class="name">Anonymous</div>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <div class="review">This is one animal myth that's true: Eating parts of a pufferfish can kill you because, in a defense mechanism to ward off predators, it contains a deadly chemical called tetrodotoxin. There's enough in one pufferfish to kill 30 people—and there’s no antidote. Still, pufferfish, called fugu, is a highly-prized delicacy in Japan, but can only be prepared by well-trained chefsAnonymous</div>
+      </div>
+    </div>
+    <div class="content">
+      <div class="image"><img src="https://static.vecteezy.com/system/resources/thumbnails/005/129/844/small_2x/profile-user-icon-isolated-on-white-background-eps10-free-vector.jpg" alt=""></div>
+      <div class="info">
+        <div class="name">Anonymous</div>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <div class="review">This is one animal myth that's true: Eating parts of a pufferfish can kill you because, in a defense mechanism to ward off predators, it contains a deadly chemical called tetrodotoxin. There's enough in one pufferfish to kill 30 people—and there’s no antidote. Still, pufferfish, called fugu, is a highly-prized delicacy in Japan, but can only be prepared by well-trained chefsAnonymous</div>
+      </div>
+    </div>
+    <div class="content">
+      <div class="image"><img src="https://static.vecteezy.com/system/resources/thumbnails/005/129/844/small_2x/profile-user-icon-isolated-on-white-background-eps10-free-vector.jpg" alt=""></div>
+      <div class="info">
+        <div class="name">Anonymous</div>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <div class="review">This is one animal myth that's true: Eating parts of a pufferfish can kill you because, in a defense mechanism to ward off predators, it contains a deadly chemical called tetrodotoxin. There's enough in one pufferfish to kill 30 people—and there’s no antidote. Still, pufferfish, called fugu, is a highly-prized delicacy in Japan, but can only be prepared by well-trained chefsAnonymous</div>
+      </div>
+    </div>
+    <div class="content">
+      <div class="image"><img src="https://static.vecteezy.com/system/resources/thumbnails/005/129/844/small_2x/profile-user-icon-isolated-on-white-background-eps10-free-vector.jpg" alt=""></div>
+      <div class="info">
+        <div class="name">Anonymous</div>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <div class="review">This is one animal myth that's true: Eating parts of a pufferfish can kill you because, in a defense mechanism to ward off predators, it contains a deadly chemical called tetrodotoxin. There's enough in one pufferfish to kill 30 people—and there’s no antidote. Still, pufferfish, called fugu, is a highly-prized delicacy in Japan, but can only be prepared by well-trained chefsAnonymous</div>
+      </div>
+    </div>
+    <div class="content">
+      <div class="image"><img src="https://static.vecteezy.com/system/resources/thumbnails/005/129/844/small_2x/profile-user-icon-isolated-on-white-background-eps10-free-vector.jpg" alt=""></div>
+      <div class="info">
+        <div class="name">Anonymous</div>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+        <div class="review">This is one animamyth that's true: Eating parts of a pufferfish can kill you because, in a defense mechanism to ward off predators, it contains a deadly chemical called tetrodotoxin. There's enough in one pufferfish to kill 30 people—and there’s no antidote. Still, pufferfish, called fugu, is a highly-prized delicacy in Japan, but can only be prepared by well-trained chefsAnonymous</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,179 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #ECF0F1;
+}
+
+/* HEADER CSS*/
+header {
+    background-color: #0C356A;
+    color: #fff;
+    padding: 10px 20px;
+    text-align: center;
+    width: 100%; 
+    height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: solid 5px #FFC436;
+    box-sizing: border-box;
+}
+.logo {
+    float: left;
+    align-items: center;
+
+}
+.logo img {
+    height: 50px;
+    width: auto;
+}
+.icons{
+    display: flex;
+    align-items: center;
+}
+.icons img {
+    margin-left: 30px;
+    height: 40px;
+    width: auto;
+}
+
+/* SEARCH BOX CSS*/
+.search-bar {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 50px;
+    outline: none;
+    width: 100%;
+    background-image: url('{% static "/mGlass.png" %}');
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 20px;
+    box-sizing: border-box;
+}
+
+/* Waz diz?
+.search-button {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+}
+*/
+
+.search-bar-container {
+    margin-left: auto;
+    margin-right: 200px;
+}
+
+/* CAROUSEL CSS*/
+.carousel-container {
+    width: 100%;
+    max-width: 1580px;
+    height: 350px;
+    border-radius: 5px;
+    margin: 50px auto 50px;
+    position: relative;
+    overflow: hidden;
+    background-color: rgba(1, 116, 190, 0.1);
+}
+.carousel-content {
+    display: flex;
+    transition: transform 0.5s ease;
+    padding-top: 30px;
+}
+.carousel-item {
+    position: relative;
+     flex: 0 0 22%; /* Show three items at a time */
+     height: 280px;
+     margin: 0 10px;
+     background-color: #fff;
+     border-radius: 5px;
+     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+     overflow: hidden;
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+}
+
+.item-details {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 0px;
+    box-sizing: border-box;
+    background-color: #fff;
+    color: #000;
+    font-size: 14px;
+    text-align: center;
+}
+.item-name {
+    margin: 0;
+    font-size: 14px;
+    font-weight: bold;
+}   
+.item-price {
+    margin: 5px 0 0;
+    font-size: 12px;
+    color: #000000;
+}
+.carousel-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+.prev {
+    left: 10px;
+}
+.next {
+    right: 10px;
+}    
+.category-container {
+    width: 90%; 
+    max-width: 1800px; 
+    margin: 50px auto;
+    height: 250px; 
+    border-radius: 50px;
+    margin-bottom: 130px;
+    font-size: 0;
+    text-align: center;
+}
+
+.category-content {
+    padding-bottom: 0px;
+}
+
+.category-item {
+    display: inline-block;
+    width: 260px;
+    height: 250px;
+    margin: 0 30px;
+    background-color: #0C356A;
+    border-radius: 150px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: 4px solid #0C356A;
+}
+.Category-Name {
+    position: relative;
+    width: 150px;
+    height: 23px;
+    align-content: center;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    color: black;
+    background-color: rgba(1, 116, 190, 0.3);
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 20px;
+}

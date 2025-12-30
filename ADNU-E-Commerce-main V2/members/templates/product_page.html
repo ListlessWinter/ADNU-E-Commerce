@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Product Page</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #ffffff;
+        }
+        .AppBar {
+            width: 100%;
+            height: 8%;
+            background-color: #0C356A; 
+            display: flex;
+            position: fixed;
+            top: 0; /* Place the app bar at the top */
+            z-index: 999; /* Ensure it's above other content */
+        }
+        .search-bar {
+            padding: 5px 10px 5px 30px;
+            width: 500px;
+            height: 30px;
+            border: none;
+            border-radius: 15px;
+            background-color: #fff;
+            color: #000;
+            align-self: center;
+            margin: auto;
+            background-image: url('https://www.freeiconspng.com/thumbs/search-icon-png/search-icon-png-5.png');
+            background-size: 20px; 
+            background-repeat: no-repeat;
+            background-position: 10px center; 
+        }
+        .Adnu-Logo {
+            width: 80px;
+            height: 70px;
+            margin-right: 10px;
+            margin-left: 40px;
+            align-self: center;
+        }
+        .Logo-Name {
+            color: #fff; 
+            margin-right: 10px;
+        }     
+        .Bar-Icon {
+            width: 50px;
+            height: 40px;
+            margin-right: 20px;
+            align-self: center;
+        }
+        .Yellow {
+            width: 100%;
+            height: 1%;
+            background-color: #FFC436; 
+            position: absolute;
+            top: 8%;
+            z-index: 998;
+        }
+
+
+        
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 75%;
+  margin: auto;
+  height: 830px;
+  margin-top: 135px;
+  background-color: rgba(1, 116, 190, 0.3);
+  box-shadow: 5px 5px 10px 3px rgba(0, 0, 0, 0.3);
+  border-radius: 15px;
+}
+
+.left, .right {
+  width: 50%;
+  padding: 30px;
+}
+.left {
+    margin-left: 100px;
+}
+.flex {
+  display: flex;
+}
+
+.flex1 {
+  display: flex;
+}
+
+.main_image {
+  width: auto;
+  height: auto;
+}
+.slide {
+    width: 440px;
+    height: 440px;
+}
+.option img {
+  width: 150px;
+  height: 150px;
+  padding: 5px;
+}
+.right {
+  padding: 50px 100px 50px -10px;
+}
+h3 {
+  color: #000000;
+  margin: 0 0 20px 0;
+  font-size: 35px;
+}
+
+h4 {
+  color: red;
+  font-size: 25px;
+}
+p {
+  margin: 10px 0 0 0;
+  line-height: 15px;
+}
+h5 {
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.P-R {
+    font-size: 20px;
+    margin-bottom: 20px
+}
+label,
+.add span,
+.color span {
+  width: 25px;
+  height: 25px;
+  background: #000;
+  border-radius: 50%;
+  margin: 20px 10px 20px 0;
+}
+
+.Var img{
+  width: 80px;
+  height: 80px;
+  padding: 5px;
+}
+
+.add label,
+.add span {
+  background: white;
+  border: 1px solid #000000;
+  color: #000000;
+  text-align: center;
+  line-height: 25px;
+}
+
+.add label {
+  padding: 10px 30px 0 20px;
+  border-radius: 50px;
+  line-height: 0;
+  background: #0C356A;
+  color: #fff;
+  font-size: 20px;
+}
+
+.Buy {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  outline: none;
+  background: #0C356A;
+  color: white;
+  margin-top: 10%;
+  border-radius: 10px;
+  font-size: 20px;
+}
+
+.Cart {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  outline: none;
+  background: #FFC436;
+  color: white;
+  margin-top: 5%;
+  border-radius: 10px;
+  font-size: 20px;
+}
+.Flag {
+  background-image: url('https://i.ibb.co/jhKLNqw/429651371-900134672114446-237689321214551333-n-1.png');
+  max-width: 75%;
+  margin: auto;
+  height: 130px;
+  margin-top: 55px;
+  margin-bottom: 30px;
+  border-radius: 15px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+}
+.Knit {
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.Info {
+    padding: 30px 0 0 10px;
+}
+.Info2 {
+    padding: 30px 0 0 300px;
+}
+.bt-con {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-left: 500px;
+    margin-top: 10px;
+}
+.bt {
+  width: 100px;
+  height: 30px;
+  border: none;
+  background: rgba(0, 0, 0, 0.3);
+  color: white;
+  border-radius: 10px;  
+}
+
+/*Customer Review*/
+.box {
+  max-width: 75%;
+  margin: auto;
+  height: 830px;
+}
+.content {
+    margin-top: 30px;
+    margin-left: 100px;
+}
+.box .content {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 10px;
+}
+
+.box .content .image {
+  margin-right: 20px; 
+}
+.content img {
+    width: 150px;
+    height: 150px;
+}
+
+.name {
+  font-weight: bold;
+  font-size: 17px;
+}
+
+.box .review {
+  flex: 1 1 auto;
+  font-size: 18px;
+}
+    </style>
+</head>
+
+<body>
+    <div class="AppBar"> 
+        <img class="Adnu-Logo" src="https://upload.wikimedia.org/wikipedia/en/thumb/e/e2/Ateneo_de_Naga_University_logo.png/175px-Ateneo_de_Naga_University_logo.png" alt="Logo">
+        <p class="Logo-Name">ADNU</p>
+        <p class="Logo-Name">E-CO</p>
+        <input type="text" class="search-bar" placeholder="Search...">
+        <img class="Bar-Icon" src="https://i.ibb.co/cF4s9Vb/carbon-shopping-cart.png" alt="carbon-shopping-cart" border="0"></a>
+        <img class="Bar-Icon" src="https://i.ibb.co/J2rLV50/pajamas-profile.png" alt="Profile Icon" border="0"></a>  
+    </div>
+    <div class="Yellow"></div>  
+
+    <!-- Product -->
+    <section>
+        <div class="container flex">
+          <div class="left">
+            <div class="main_image">
+              <img src="https://media.karousell.com/media/photos/products/2021/8/18/genshin_impact_klee_dodoco_cro_1629289573_c5f6d1b8_progressive.jpg" class="slide">
+            </div>
+            <div class="option flex">
+              <img src="https://i.pinimg.com/736x/5c/81/bf/5c81bff93198c92a8380224dcb1c22d6.jpg" onclick="img('https://i.pinimg.com/736x/5c/81/bf/5c81bff93198c92a8380224dcb1c22d6.jpg')">
+              <img src="https://media.karousell.com/media/photos/products/2021/8/18/genshin_impact_klee_dodoco_cro_1629289573_c5f6d1b8_progressive.jpg" onclick="img('https://media.karousell.com/media/photos/products/2021/8/18/genshin_impact_klee_dodoco_cro_1629289573_c5f6d1b8_progressive.jpg')">
+              <img src="https://i.etsystatic.com/32081763/r/il/0c5bd8/3655616872/il_fullxfull.3655616872_l7nm.jpg" onclick="img('https://i.etsystatic.com/32081763/r/il/0c5bd8/3655616872/il_fullxfull.3655616872_l7nm.jpg')">
+            </div>
+          </div>
+          <div class="right">
+            <h3>Genshin Impact Klee Dodoco Crochet keychain</h3>
+            <p class="P-R">5 ⭐⭐⭐⭐⭐ 26 ratings | 29 Sold </p>
+            <h4> <strong>P</strong>100 </h4>
+            <h5>About this Item</h5>
+            <p>-Size: 6 inch</p>
+            <p>-Weight: 1kg</p>
+            <p>-Material: Cotton & Alpaca</p>
+            <p>-Dry wash only</p>
+            <h5>Variety's:</h5>
+            <div class="Var">
+                <img src="https://i.etsystatic.com/32081763/r/il/0c5bd8/3655616872/il_fullxfull.3655616872_l7nm.jpg" onclick="img('https://i.etsystatic.com/32081763/r/il/0c5bd8/3655616872/il_fullxfull.3655616872_l7nm.jpg')">
+            </div>
+            <h5>Quantity</h5>
+            <div class="add flex1">
+              <span>-</span>
+              <label>1</label>
+              <span>+</span>
+            </div>
+            
+            <button class="Buy">Buy Now</button>
+            <button class="Cart">Add to Cart</button>
+          </div>
+        </div>
+      </section>
+      <script>
+
+        function img(anything) {
+          document.querySelector('.slide').src = anything;
+        }
+    
+        function change(change) {
+          const line = document.querySelector('.home');
+          line.style.background = change;
+        }
+      </script>
+    </div>
+
+    <!-- Shop -->
+    <section>
+        <div class="Flag">
+            <div class="Shop">
+                <img src="https://i.ibb.co/tPPXZR5/Ellipse-6.png" alt="Ellipse-6" border="0" class="Knit">
+            </div>
+            <div class="Info">
+                <p>Knit n' Clean</p>
+                <p>Followers Count |</p>
+                <p>Ratings</p>
+            </div>
+            <div class="Info2">
+                <p>Location&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Xavier Hall Ground Floor</p>
+                <p>Email&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="">KnitnClean@gmail.com</a></p>
+                <p>Products&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;50</p>
+            </div>
+            <div class="bt-con">
+                <button class="bt">+Follow</button>
+                <button class="bt">Message</button>
+                <button class="bt">Enter Shop</button>
+            </div>
+      
+        </div>
+
+   <!-- Review Section -->
+    </section>
+    <br>
+    <br>
+    <br>
+  <h3 style="margin-left: 300px;">Chech out our Reviews (26) ⭐⭐⭐⭐⭐</h3>
+
+  <div class="box">
+  <div class="content">
+    <div class="image"><img src="https://static.vecteezy.com/system/resources/thumbnails/005/129/844/small_2x/profile-user-icon-isolated-on-white-background-eps10-free-vector.jpg" alt=""></div>
+    <div class="info">
+      <div class="name">Anonymous</div>
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <div class="review">This is one animal myth that's true: Eating parts of a pufferfish can kill you because, in a defense mechanism to ward off predators, it contains a deadly chemical called tetrodotoxin. There's enough in one pufferfish to kill 30 people—and there’s no antidote. Still, pufferfish, called fugu, is a highly-prized delicacy in Japan, but can only be prepared by well-trained chefsAnonymous</div>
+    </div>
+  </div>
+  <div class="content">
+    <div class="image"><img src="https://static.vecteezy.com/system/resources/thumbnails/005/129/844/small_2x/profile-user-icon-isolated-on-white-background-eps10-free-vector.jpg" alt=""></div>
+    <div class="info">
+      <div class="name">Anonymous</div>
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <div class="review">This is one animal myth that's true: Eating parts of a pufferfish can kill you because, in a defense mechanism to ward off predators, it contains a deadly chemical called tetrodotoxin. There's enough in one pufferfish to kill 30 people—and there’s no antidote. Still, pufferfish, called fugu, is a highly-prized delicacy in Japan, but can only be prepared by well-trained chefsAnonymous</div>
+    </div>
+  </div>
+  <div class="content">
+    <div class="image"><img src="https://static.vecteezy.com/system/resources/thumbnails/005/129/844/small_2x/profile-user-icon-isolated-on-white-background-eps10-free-vector.jpg" alt=""></div>
+    <div class="info">
+      <div class="name">Anonymous</div>
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <div class="review">This is one animal myth that's true: Eating parts of a pufferfish can kill you because, in a defense mechanism to ward off predators, it contains a deadly chemical called tetrodotoxin. There's enough in one pufferfish to kill 30 people—and there’s no antidote. Still, pufferfish, called fugu, is a highly-prized delicacy in Japan, but can only be prepared by well-trained chefsAnonymous</div>
+    </div>
+  </div>
+  <div class="content">
+    <div class="image"><img src="https://static.vecteezy.com/system/resources/thumbnails/005/129/844/small_2x/profile-user-icon-isolated-on-white-background-eps10-free-vector.jpg" alt=""></div>
+    <div class="info">
+      <div class="name">Anonymous</div>
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <div class="review">This is one animal myth that's true: Eating parts of a pufferfish can kill you because, in a defense mechanism to ward off predators, it contains a deadly chemical called tetrodotoxin. There's enough in one pufferfish to kill 30 people—and there’s no antidote. Still, pufferfish, called fugu, is a highly-prized delicacy in Japan, but can only be prepared by well-trained chefsAnonymous</div>
+    </div>
+  </div>
+  <div class="content">
+    <div class="image"><img src="https://static.vecteezy.com/system/resources/thumbnails/005/129/844/small_2x/profile-user-icon-isolated-on-white-background-eps10-free-vector.jpg" alt=""></div>
+    <div class="info">
+      <div class="name">Anonymous</div>
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <div class="review">This is one animal myth that's true: Eating parts of a pufferfish can kill you because, in a defense mechanism to ward off predators, it contains a deadly chemical called tetrodotoxin. There's enough in one pufferfish to kill 30 people—and there’s no antidote. Still, pufferfish, called fugu, is a highly-prized delicacy in Japan, but can only be prepared by well-trained chefsAnonymous</div>
+    </div>
+  </div>
+  <div class="content">
+    <div class="image"><img src="https://static.vecteezy.com/system/resources/thumbnails/005/129/844/small_2x/profile-user-icon-isolated-on-white-background-eps10-free-vector.jpg" alt=""></div>
+    <div class="info">
+      <div class="name">Anonymous</div>
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+      <div class="review">This is one animamyth that's true: Eating parts of a pufferfish can kill you because, in a defense mechanism to ward off predators, it contains a deadly chemical called tetrodotoxin. There's enough in one pufferfish to kill 30 people—and there’s no antidote. Still, pufferfish, called fugu, is a highly-prized delicacy in Japan, but can only be prepared by well-trained chefsAnonymous</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
+

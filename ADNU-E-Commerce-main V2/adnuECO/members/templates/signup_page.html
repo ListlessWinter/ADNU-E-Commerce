@@ -1,0 +1,81 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="{% static 'signup.css' %}">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+        
+        <title>ADNU E-CO | Sign Up</title>
+        <link
+            rel="icon"
+            href="https://i.ibb.co/thJSh2D/image.png"
+            type="image/x-icon"
+        />
+    </head>
+
+    <body>
+        <div class="base_container">
+            <div class="blue_container">
+                <h4 class="Start">Start your Journey at</h4>
+                <img class="Adnu_E-CO" src="https://i.ibb.co/HKpwr5X/image.png" alt="ADNU_ECO">
+                <img class="Signup_pic" src="https://i.ibb.co/P6s5vDj/image.png" alt="Journey">
+            </div>
+
+            <div class="white_container">
+                <h3 class="Title">Create an Account</h3>
+                <form class="form">
+                    <label for="email">Email:</label> <br>
+                    <input type="email" name="email" placeholder="Please enter your email" class="input-field"/>
+                    <label for="username">Username:</label> <br>
+                    <input type="text" name="text" placeholder="Please enter your username" class="input-field"/>
+                    <label for="password">Password:</label> <br> 
+                    <input type="password" name="password" placeholder="Please enter your password" class="input-field"/>
+                </form>
+                <button class="signup_button" onclick="redirectToLogInPage()">SIGN UP</button>
+                <div class="centered-elements">
+                    <p class="Have_account">Already have an account?</p>
+                    <button class="login_button" onclick="redirectToLogInPageHaveAccount()">Log In</button>
+                </div>                
+            </div>
+
+            <div class="yellow_line"></div>
+        </div>
+
+        <script>
+            function redirectToLogInPage() 
+            {
+                var inputs = document.querySelector('.form').getElementsByTagName('input');
+
+                // Check input
+                var isEmpty = false;
+                for (var i = 0; i < inputs.length; i++) 
+                {
+                    if (inputs[i].value.trim() === '') 
+                    {
+                        isEmpty = true;
+                        break;
+                    }
+                }
+
+                if (isEmpty) 
+                {
+                    alert('Please input your email, username, and password.');
+                } 
+                else 
+                {
+                    window.location.href = "{% url 'login' %}";
+                }
+            }
+
+            function redirectToLogInPageHaveAccount() 
+            {
+                window.location.href = "{% url 'login' %}";
+            }
+        </script>
+    </body>
+</html>

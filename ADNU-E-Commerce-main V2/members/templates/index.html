@@ -1,0 +1,118 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>AdNU E-CO</title>
+
+    <style>
+        /* CSS Styles for Header */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* HEADER CSS*/
+        header {
+            background-color: #0C356A;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            width: auto; 
+            height: 75px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: solid 5px #FFC436;
+        }
+        .logo {
+            float: left;
+            padding: 10px;
+
+        }
+        .logo img {
+            height: 50px;
+            width: auto;
+        }
+        .icons{
+            padding: 10px;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+        .icons img {
+            margin-left: 30px;
+            height: 40px;
+            width: auto;
+        }
+
+        /* SEARCH BOX CSS*/
+        .search-bar {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 50px;
+            outline: none;
+            width: 500px;
+            background-image: url('{% static "/mGlass.png" %}');
+            background-repeat: no-repeat;
+            background-position: right 10px center;
+            background-size: 20px;
+        }
+
+        .search-button {
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+        }
+
+        .search-bar-container {
+            position: relative;
+            z-index: 1;
+        }
+        .search-container {
+            margin-left: 600px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <!-- Name and Logo of website -->
+        <div class="logo">
+            <img src="{% static '/Logo&Name.png' %}" alt="Logo & Name">
+        </div>
+
+        <!-- Search bar -->
+        <div class="search-container" class="search-bar-container">
+            <form action="/search" method="get">
+
+                <input type="text" name="q" class="search-bar" placeholder="Search...">
+
+            </form>
+        </div>
+    
+
+        <!-- Cart and Profile Icons -->
+        <div class="icons">
+            <img src="{% static '/cart.png' %}" alt="Cart Icon">
+            <img src="{% static '/user.png' %}" alt="User Icon">
+        </div>
+
+    </header>
+    <!-- End Header -->
+
+    <!-- Your webpage content goes here -->
+    <div>
+        <!-- Example content -->
+        <h1>Welcome to our E-commerce Website</h1>
+        <p>This is a sample header for your e-commerce webpage. You can customize it further according to your needs.</p>
+    </div>
+
+</body>
+</html>

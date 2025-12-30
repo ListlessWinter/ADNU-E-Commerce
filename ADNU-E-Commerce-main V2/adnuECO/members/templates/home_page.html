@@ -1,0 +1,127 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="{% static 'styles.css' %}">
+    <link href='https://fonts.googleapis.com/css?family=Inter' rel='stylesheet'>
+    <title>AdNU E-CO</title>
+
+</head>
+<body>
+    <!-- Header -->
+    {% include 'header.html' %}
+
+    <!-- Carousel -->
+
+    <div class="carousel-container">
+        <div class="carousel-content">
+          <div class="carousel-item" style="margin-left: 50px; background-image: url('https://media.karousell.com/media/photos/products/2021/8/18/genshin_impact_klee_dodoco_cro_1629289573_c5f6d1b8_progressive.jpg');">
+            <a href="{% url 'product' %}">
+            <div class="item-details">
+                <h3 class="item-name">Genshin Impact Klee Dodoco Cro</h3>
+                <p class="item-price">₱100.00</p>
+            </div>
+          </a>
+          </div>
+          <div class="carousel-item" style="background-image: url('https://down-ph.img.susercontent.com/file/ph-11134207-7r98v-lq7cdnmnqcenea')">
+            <div class="item-details">
+                <h3 class="item-name">Frieren Stickers</h3>
+                <p class="item-price">₱30.00</p>
+            </div>
+        </div>
+          <div class="carousel-item" style="background-image: url('https://animemangastore.com/wp-content/uploads/2020/11/no-game-no-life-keychain.jpg')">
+            <div class="item-details">
+                <h3 class="item-name">No Game No Life Keychains</h3>
+                <p class="item-price">₱60.00</p>
+            </div>
+        </div>
+          <div class="carousel-item" style="background-image: url('https://delaraescreations.com/cdn/shop/products/PXL_20230324_175729976.jpg?v=1679682881')">
+            <div class="item-details">
+                <h3 class="item-name">Dinosaur Crochet</h3>
+                <p class="item-price">₱175.00</p>
+            </div>
+        </div>
+          <div class="carousel-item" style="background-image: url('https://i.ebayimg.com/images/g/-CMAAOSwnZFkLmss/s-l1200.webp')">
+            <div class="item-details">
+                <h3 class="item-name">Flower and Vase Crochet</h3>
+                <p class="item-price">₱250.00</p>
+            </div>
+        </div>
+          <div class="carousel-item" style="background-image: url('https://i.ebayimg.com/images/g/CC4AAOSwC3VgLCi3/s-l1600.jpg')">
+            <div class="item-details">
+                <h3 class="item-name">Sapphire Pendant</h3>
+                <p class="item-price">₱100.00</p>
+            </div>
+        </div>
+        </div>
+        <img src="../static/prev.png" class="carousel-button prev" alt="Previous" onclick="goToPrevSlide()">
+
+        <img src="../static/nxt.png" class="carousel-button next" alt="Next" onclick="goToNextSlide()">
+     </div>
+
+      <script>
+        const carouselContent = document.querySelector('.carousel-content');
+        const carouselItems = document.querySelectorAll('.carousel-item');
+        const totalItems = carouselItems.length;
+        let currentIndex = 0;
+      
+        function goToNextSlide() {
+          if (currentIndex < totalItems - 1) { // Move forward by 1 items
+            currentIndex += 1;
+          } else {
+            currentIndex = 0;
+          }
+          updateCarousel();
+        }
+      
+        function goToPrevSlide() {
+          if (currentIndex > 0) {
+            currentIndex -= 1; // Move backward by 1 items
+          } else {
+            currentIndex = totalItems - 1;
+          }
+          updateCarousel();
+        }
+      
+        function updateCarousel() {
+          const itemWidth = carouselContent.clientWidth / totalItems;
+          carouselContent.style.transform = `translateX(-${currentIndex * itemWidth}px)`;
+        }
+      </script>
+
+<h3 style="margin: 0 160px; font-family: 'Inter' ;font-size: 25px;">PRODUCT CATEGORIES</h3>
+
+<div class="category-container">
+  <div class="category-content">
+      <div class="category-item" style="margin-left: 50px; background-image: url('https://img.lazcdn.com/g/p/3187ca6c5db8358836a9750dbb33bb19.jpg_720x720q80.jpg');">
+          <p class="Category-Name">Stickers</p>
+      </div>
+      <div class="category-item" style="background-image: url('https://i.ebayimg.com/images/g/qV4AAOSwcYtjWPjH/s-l1200.webp')">
+          <p class="Category-Name">Key Chains</p>
+      </div>
+      <div class="category-item" style="background-image: url('https://img.lazcdn.com/g/p/bf84fbbad07ac83b57e7d137ec148fd2.jpg_720x720q80.jpg')">
+          <p class="Category-Name">Pins</p>
+      </div>
+  </div>
+</div>
+
+<div class="category-container">
+  <div class="category-content">
+      <div class="category-item" style="margin-left: 50px; background-image: url('https://theloopedcrafts.com/cdn/shop/collections/D1C1053D-8CEF-40F5-AEBF-74A5F49E8987_5.jpg?v=1682066568');">
+          <p class="Category-Name">Crochets</p>
+      </div>
+      <div class="category-item" style="background-image: url('https://i.pinimg.com/736x/5e/af/eb/5eafeb0bd0a54bd08b64b4f1b6696c57.jpg')">
+          <p class="Category-Name">Jewelries</p>
+      </div>
+      <div class="category-item" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4hVEIL4v7mZ4S8FKMiigDBEKSQDwkiwnV0KE-TNWqKA&s')">
+          <p class="Category-Name">Others</p>
+      </div>
+  </div>
+</div>
+
+
+</body>
+</html>

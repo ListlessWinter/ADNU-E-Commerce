@@ -1,0 +1,25 @@
+{% load static %}
+
+<header>
+    <!-- Name and Logo of website -->
+    <div class="logo">
+        <img src="{% static '/Logo&Name.png' %}" alt="Logo & Name">
+    </div>
+
+    <!-- Search bar -->
+    <div class="search-bar-container">
+        <form action="/search" method="get">
+
+            <input type="text" name="q" class="search-bar" placeholder="Search...">
+
+        </form>
+    </div>
+
+
+    <!-- Cart and Profile Icons -->
+    <div class="icons">
+        <img src="{% static '/cart.png' %}" alt="Cart Icon">
+        <img src="{% static '/user.png' %}" alt="User Icon">
+    </div>
+
+</header>

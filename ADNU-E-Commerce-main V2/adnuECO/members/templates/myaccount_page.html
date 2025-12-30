@@ -1,0 +1,40 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" type="text/css" href="{% static 'myaccount.css' %}">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+        <title>ADNU E-CO | My Account</title>
+        <link
+            rel="icon"
+            href="https://i.ibb.co/thJSh2D/image.png"
+            type="image/x-icon"
+        />
+    </head>
+
+    <body>
+        {% include 'header.html' %}  
+      
+        <div class="profile_container">
+            <img class="profile_picture" src="https://miro.medium.com/v2/resize:fit:700/1*7Qy6qbDkrIQ_7qPrnSqkiA.png" alt="Profile Picture">
+        </div>
+        
+        <div class="base_container">
+            <div class="profile_header">STUDENT PROFILE</div>
+            <div class="profile_details">
+                <p>Student ID NO :</p>
+                <p>Name : Killua Zoldyck</p>
+                <p>Course : Bachelor of Professional Assassination</p>
+                <p>Year Level : 2ND YEAR</p>
+                <p>GBOX : KilHXH@gbox.adnu.edu.ph</p>
+            </div>
+
+            <div class="yellow_line"></div>
+        </div>
+    </body>
+</html>

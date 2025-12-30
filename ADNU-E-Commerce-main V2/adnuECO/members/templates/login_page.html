@@ -1,0 +1,86 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" type="text/css" href="{% static 'login.css' %}">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+        
+        <title>ADNU E-CO | Login</title>
+        <link
+            rel="icon"
+            href="https://i.ibb.co/thJSh2D/image.png"
+            type="image/x-icon"
+        />
+    </head>
+
+    <body>
+        <div class="base_container">
+            <div class="blue_container">
+                <img class="Adnu_Logo" src="https://upload.wikimedia.org/wikipedia/en/thumb/e/e2/Ateneo_de_Naga_University_logo.png/175px-Ateneo_de_Naga_University_logo.png" alt="Logo">
+                <img class="Adnu_E-CO" src="https://i.ibb.co/j8jxptJ/image.png" alt="ECO">
+                <img class="Login_pic" src="https://i.ibb.co/z8wfBTh/image.png" alt="Commerce">
+            </div>
+
+            <div class="white_container">
+                <h3 class="Greeting">WELCOME BACK!</h3>
+                <form class="form">
+                    <label for="email">Email:</label> <br>
+                    <input type="email" name="email" placeholder="Please enter your email" class="input-field"/>
+                    <label for="password">Password:</label> <br> 
+                    <input type="password" name="password" placeholder="Please enter your password" class="input-field"/>
+                </form>
+                <button class="login_button" onclick="redirectToHomePage()">LOG IN</button>
+                <button class="forgot_password_button" onclick="redirectToForgotPassword()">Forgot Password?</button>
+                <br>
+                <div class="centered-elements">
+                    <p class="New_Here">New to ADNU E-CO?</p>
+                    <button class="signup_button" onclick="redirectToSignup()">Sign Up</button>
+                </div>                
+            </div>
+
+            <div class="yellow_line"></div>
+        </div>
+
+        <script>
+            function redirectToHomePage() 
+            {
+                var inputs = document.querySelector('.form').getElementsByTagName('input');
+
+                // Check input
+                var isEmpty = false;
+                for (var i = 0; i < inputs.length; i++) 
+                {
+                    if (inputs[i].value.trim() === '') 
+                    {
+                        isEmpty = true;
+                        break;
+                    }
+                }
+
+                if (isEmpty) 
+                {
+                    alert('Please input your email and password.');
+                } 
+                else 
+                {
+                    window.location.href = "{% url 'home' %}";
+                }
+            }
+
+            function redirectToForgotPassword() 
+            {
+                window.location.href = "forgot_password.html";
+            }
+
+            function redirectToSignup() 
+            {
+                window.location.href = "{% url 'signup' %}";
+            }
+        </script>
+    </body>
+</html>

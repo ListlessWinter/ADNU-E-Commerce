@@ -1,0 +1,153 @@
+            body 
+            {
+                background-image: 
+                linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+                url('https://i.ibb.co/dPWLwLW/ADNU-2.png');
+                background-size: cover;
+                font-family: Inter;
+            }
+            .base_container 
+            {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                width: 550px;
+                height: 320px;
+                background-color: white;
+                box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.3);
+                border-radius: 4px;
+            }
+            .blue_container 
+            {
+                position: absolute;
+                top: 50%;
+                right: 0; 
+                transform: translateY(-50%);
+                width: 240px;
+                height: 320px;
+                background-color: #0C356A;
+                border-radius: 4px;
+            }
+            .yellow_line
+            {
+                position: absolute;
+                top: 50%;
+                right: 43%; 
+                transform: translateY(-50%);
+                width: 4px;
+                height: 320px;
+                background-color: #FFC436;
+            }
+            .Start
+            {
+                margin-top: 40px;
+                color: white;
+                text-align: center;
+            }
+            .Adnu_E-CO
+            {
+                position: absolute;
+                top: 23%;
+                left: 51%;
+                transform: translate(-50%, -50%);
+                width: 68px;
+                height: 21px;
+            }
+            .Signup_pic
+            {
+                position: absolute;
+                top: 58%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                width: 222px;
+                height: 252px;
+            }
+            .white_container
+            {
+                position: absolute;
+                top: 50%;
+                left: 0%; 
+                transform: translateY(-50%);
+                width: 310px;
+                height: 320px;
+                background-color: #ffffff;
+                border-radius: 4px;
+            }
+            .Title
+            {
+                padding-top: 6px;
+                text-align: center;
+            }
+            .form
+            {
+                padding-left: 30px;
+                padding-right: 30px;
+            }
+            .form label 
+            {
+                font-size: 12px;
+                margin-bottom: 5px;
+            }
+            .form input[type="email"],
+            .form input[type="text"],
+            .form input[type="password"] 
+            {
+                width: 98%;
+                height: 30px;
+                border-radius: 4px;
+                border-width: 1px;
+            }  
+            .form input[type="email"] 
+            {
+                margin-bottom: 6px;
+            }
+            .form input[type="text"] 
+            {
+                margin-bottom: 6px;
+            }
+            .form input[type="password"] 
+            {
+                margin-bottom: 12px;
+            }
+            .input-field::placeholder
+            {
+                font-size: 12px;
+                padding-left: 4px;
+            }   
+            .signup_button 
+            {
+                width: 81%;
+                height: 30px;
+                padding-left: 30px;
+                padding-right: 30px;
+                background-color: #0C356A;
+                color: white;
+                font-weight: bold;
+                border: none;
+                border-radius: 4px;
+                cursor: pointer;
+                display: block; 
+                margin: 0 auto; 
+            }   
+            .Have_account
+            {
+                color: rgba(0, 0, 0, 0.35);
+                font-size: 12px;
+            }
+            .login_button
+            {
+                color: #CC5454;
+                background-color: white;
+                border: none;
+                font-size: 12px;
+            }
+            .Have_account, .login_button 
+            {
+                display: inline;
+            }
+            .centered-elements 
+            {
+                margin-top: 6px;
+                text-align: center; 
+            }
